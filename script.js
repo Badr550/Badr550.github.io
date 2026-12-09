@@ -65,7 +65,7 @@ const projects = [
     categories: ["sql"],
     stack: "SQL + Database Design",
     title: "Restaurant Database",
-    image: RAW_BASE + "project_database/main/ERD_after_normlazaion.png",
+    image: RAW_BASE + "project_database/main/ERD_after_normalisation.png",
     description: "A relational database project covering the design, normalisation and implementation of a restaurant schema.",
     bullets: [
       "Modelled entities and relationships in an ERD, normalised the design to 3NF and documented the mapping from the original tables.",
