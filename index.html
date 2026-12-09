@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Badr Ahmed's portfolio: data science, machine learning, AI applications, SQL and Power BI projects.">
+  <meta property="og:title" content="Badr Ahmed | Data Science Portfolio">
+  <meta property="og:description" content="Data science, machine learning, AI applications and business intelligence projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="photo.jpg">
+  <title>Badr Ahmed | Data Science Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="site-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">Badr Ahmed<span> / DATA SCIENCE</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a class="button button-primary nav-cv" href="https://drive.google.com/file/d/1JOcaL_xDQJUST8eEPDJOBYz3CQbh07X_/view?usp=sharing" download>Download CV</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <canvas class="hero-field" id="hero-field" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">DATA SCIENCE · PYTHON · SQL · MACHINE LEARNING · POWER BI</p>
+            <h1>Hi, I'm <span>Badr Ahmed.</span></h1>
+            <p class="hero-intro">I work across data projects, from preparing datasets and training models to building applications and presenting results.</p>
+            <p class="hero-description">
+              Final-year B.Sc. Artificial Intelligence and Data Management student at Badr University in Assiut, graduating in June 2027. I work with Python, SQL, scikit-learn, LangChain, ChromaDB, Power BI and Streamlit.
+            </p>
+
+            <div class="button-row">
+              <a class="button button-primary" href="#projects">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
+                Explore Projects
+              </a>
+              <a class="button button-secondary" href="https://drive.google.com/file/d/1JOcaL_xDQJUST8eEPDJOBYz3CQbh07X_/view?usp=sharing" download>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v10"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>
+                Download CV
+              </a>
+            </div>
+
+            <div class="social-links" aria-label="Social links">
+              <a href="https://www.linkedin.com/in/badr-ahmed-13b864300" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/Badr550" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="mailto:notbadrahmed@gmail.com">Email</a>
+            </div>
+          </div>
+
+          <div class="profile-frame">
+            <div class="profile-placeholder">
+              <span>YOUR PHOTO</span>
+              <small>Save your portrait as photo.jpg<br>in the same folder as index.html</small>
+            </div>
+            <img src="photo.jpg" alt="Portrait of Badr Ahmed" onerror="this.remove()">
+          </div>
+        </div>
+
+        <div class="stats-grid" aria-label="Portfolio overview">
+          <div class="stat-card">
+            <strong>5</strong>
+            <span>Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <strong>2</strong>
+            <span>Power BI Reports</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-stack">Python + SQL<br>scikit-learn + MLflow</strong>
+            <span>Data & Modeling</span>
+          </div>
+          <div class="stat-card">
+            <strong class="stat-stack">LangChain + ChromaDB<br>Power BI + Streamlit</strong>
+            <span>Applications & BI</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">01 / SELECTED WORK</p>
+        <h2>Featured Projects</h2>
+        <p class="section-lead">Projects covering retrieval applications, predictive modeling, data analysis, databases and frontend development.</p>
+
+        <div class="filter-list" role="group" aria-label="Filter projects">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="ml" aria-pressed="false">Machine Learning</button>
+          <button class="filter-button" type="button" data-filter="py" aria-pressed="false">Python</button>
+          <button class="filter-button" type="button" data-filter="sql" aria-pressed="false">SQL</button>
+          <button class="filter-button" type="button" data-filter="pbi" aria-pressed="false">Power BI</button>
+          <button class="filter-button" type="button" data-filter="app" aria-pressed="false">Applications</button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
+        </div>
+
+        <div id="project-list" class="project-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="eyebrow">02 / TOOLKIT</p>
+        <h2>Technical Skills</h2>
+        <p class="section-lead">Tools and methods used across the projects shown on this portfolio.</p>
+        <div id="skill-list" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">03 / BACKGROUND</p>
+        <h2>About Me</h2>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I'm a final-year Artificial Intelligence and Data Management student at Badr University in Assiut, majoring in Data Science. My project work covers data preparation, exploratory analysis, machine learning, retrieval-based applications and data presentation.
+            </p>
+            <p>
+              I enjoy connecting technical work to the question it is meant to answer, whether that means understanding a housing market, checking an answer against a policy document or making information easier to explore through an application.
+            </p>
+          </div>
+
+          <aside class="info-card">
+            <dl>
+              <dt>Location</dt>
+              <dd>Cairo, Egypt</dd>
+              <dt>Education</dt>
+              <dd>B.Sc. Artificial Intelligence and Data Management</dd>
+              <dt>Major</dt>
+              <dd>Data Science</dd>
+              <dt>Expected Graduation</dt>
+              <dd>June 2027</dd>
+              <dt>Languages</dt>
+              <dd>Arabic (Native), English (Good)</dd>
+            </dl>
+          </aside>
+        </div>
+
+        <h3 class="subheading">How I Work</h3>
+        <div id="workflow-list" class="workflow-grid"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <p class="eyebrow">04 / LEADERSHIP</p>
+        <h2>Experience</h2>
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <h3>Campus Director, Hult Prize Foundation</h3>
+            <span>Oct 2024 - Mar 2026</span>
+          </div>
+          <p>Led two university-wide Hult Prize OnCampus competitions, coordinating about 17 teams in the first season and 29 in the second.</p>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <h3>Head of Human Resources, TEDx BUA</h3>
+            <span>Jul 2025 - Present</span>
+          </div>
+          <p>Managed recruitment and HR operations, and supported team coordination and organisational activities.</p>
+        </article>
+
+        <article class="experience-card">
+          <div class="experience-heading">
+            <h3>Independent Data and AI Projects</h3>
+            <span>Self-directed</span>
+          </div>
+          <p>Built independent projects across data analysis, machine learning, retrieval applications and interactive interfaces.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">05 / GET IN TOUCH</p>
+        <h2>Let's Talk.</h2>
+        <p class="section-lead">For opportunities, project discussions or questions, feel free to reach out.</p>
+
+        <div class="contact-grid">
+          <a class="contact-tile" href="mailto:notbadrahmed@gmail.com" aria-label="Email: notbadrahmed@gmail.com">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg></div>
+            <div class="contact-body">
+              <span class="contact-label">Email</span>
+              <div class="contact-value">notbadrahmed@gmail.com</div>
+            </div>
+          </a>
+          <a class="contact-tile" href="https://wa.me/201159595108" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp: +20 115 959 5108">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.19 8.19 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14 0-.31-.02-.47-.02-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29z"/></svg></div>
+            <div class="contact-body">
+              <span class="contact-label">WhatsApp</span>
+              <div class="contact-value">+20 115 959 5108</div>
+            </div>
+          </a>
+          <a class="contact-tile" href="https://www.linkedin.com/in/badr-ahmed-13b864300" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn: linkedin.com/in/badr-ahmed-13b864300">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C20.4 8.75 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.56-2.3 3.2V21H9z"/></svg></div>
+            <div class="contact-body">
+              <span class="contact-label">LinkedIn</span>
+              <div class="contact-value">linkedin.com/in/badr-ahmed-13b864300</div>
+            </div>
+          </a>
+          <a class="contact-tile" href="https://github.com/Badr550" target="_blank" rel="noopener noreferrer" aria-label="GitHub: github.com/Badr550">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5z"/></svg></div>
+            <div class="contact-body">
+              <span class="contact-label">GitHub</span>
+              <div class="contact-value">github.com/Badr550</div>
+            </div>
+          </a>
+          <div class="contact-tile">
+            <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+            <div class="contact-body">
+              <span class="contact-label">Location</span>
+              <div class="contact-value">Cairo, Egypt</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="button-row">
+          <a class="button button-primary" href="mailto:notbadrahmed@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7.5 8.5 6 8.5-6"/></svg>Send Email</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/badr-ahmed-13b864300" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95C20.4 8.75 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.56-2.3 3.2V21H9z"/></svg>LinkedIn</a>
+          <a class="button button-secondary" href="https://github.com/Badr550" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.79 1.2 1.79 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.7 5.4-5.26 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.8.55A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+          <a class="button button-secondary" href="https://drive.google.com/file/d/1JOcaL_xDQJUST8eEPDJOBYz3CQbh07X_/view?usp=sharing" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4.5 19.5h15"/></svg>Download CV</a>
+        </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Badr Ahmed | Data Science | Python, SQL, Machine Learning and Power BI</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
