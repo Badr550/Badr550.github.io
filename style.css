@@ -446,6 +446,18 @@ a:focus-visible {
   transform: scale(1.02);
 }
 
+/* Video previews use the video's own thumbnail, which is a 4:3 image with
+   letterbox bars. Cover plus a small zoom crops the bars so the preview fills
+   the 16:9 frame instead of showing black bands. */
+.project-image--video img {
+  object-fit: cover;
+  transform: scale(1.23);
+}
+
+.project-link:hover .project-image--video img {
+  transform: scale(1.26);
+}
+
 .project-placeholder {
   position: absolute;
   inset: 0;
