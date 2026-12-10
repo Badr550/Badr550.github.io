@@ -27,7 +27,8 @@ const projects = [
     categories: ["py", "ml", "app"],
     stack: "Python + LangChain + ChromaDB",
     title: "PolicyPulse",
-    image: "project-policypulse.png",
+    image: "https://i.ytimg.com/vi/nm-MEpD4dJA/sddefault.jpg",
+    video: "https://youtu.be/nm-MEpD4dJA",
     description: "A retrieval-augmented assistant that answers questions about EDPB guidelines and shows the source passages behind each answer.",
     bullets: [
       "Built a retrieval-augmented assistant over an 18-page EDPB guidelines PDF, split into 500-character chunks with 50-character overlap, about 35 passages in total.",
@@ -190,19 +191,22 @@ function createVisual(project) {
       : "";
 
   const frame = `
-      <div class="project-image">
+      <div class="project-image${project.video ? " project-image--video" : ""}">
         ${createPlaceholder(project)}
         ${media}
       </div>
     `;
 
-  const visualHref = project.site || project.link.href;
+  const visualHref = project.video || project.site || project.link.href;
+  const visualLabel = project.video
+    ? `Watch the demo video: ${project.title}`
+    : `${project.link.label}: ${project.title}`;
 
   return `
     <div class="project-visual">
       <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i></div>
       ${visualHref
-        ? `<a class="project-link" href="${visualHref}" target="_blank" rel="noopener noreferrer" aria-label="${project.link.label}: ${project.title}">${frame}</a>`
+        ? `<a class="project-link" href="${visualHref}" target="_blank" rel="noopener noreferrer" aria-label="${visualLabel}">${frame}</a>`
         : `<div class="project-link">${frame}</div>`}
     </div>
   `;
